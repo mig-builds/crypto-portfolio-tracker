@@ -1,0 +1,218 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-header h1 {
+  text-align: center;
+}
+
+.error-message {
+  background: #7f1d1d;
+  color: #fecaca;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.add-holding-form {
+  display: flex;
+  gap: 10px;
+  background: #111827;
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.coin-search {
+  position: relative;
+  flex: 2;
+}
+
+.add-holding-form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #334155;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+.add-holding-form input[type="number"] {
+  flex: 1;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #1e293b;
+  border-radius: 4px;
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.suggestions li {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.suggestions li:hover {
+  background: #334155;
+}
+
+.add-holding-form button {
+  background: #22c55e;
+  color: #0b1120;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-holding-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.portfolio-summary {
+  display: flex;
+  gap: 15px;
+}
+
+.summary-box {
+  flex: 1;
+  background: #111827;
+  padding: 15px 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-box span {
+  font-size: 12px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.summary-box strong {
+  font-size: 20px;
+}
+
+.positive {
+  color: #22c55e;
+}
+
+.negative {
+  color: #ef4444;
+}
+
+.holdings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111827;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.holdings-table th,
+.holdings-table td {
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.holdings-table img {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.holdings-table button {
+  background: none;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #94a3b8;
+  padding: 20px;
+}
+
+.price-chart {
+  background: #111827;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.chart-controls {
+  margin-bottom: 10px;
+}
+
+.chart-controls select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #0b1120;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+}
+
+.top-coins-list {
+  background: #111827;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.top-coins-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.top-coins-list li {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #1e293b;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.top-coins-list li:hover {
+  background: #1e293b;
+}
+
+.top-coins-list img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.coin-name {
+  display: flex;
+  align-items: center;
+}
+
+/* review */
